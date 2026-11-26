@@ -32,6 +32,10 @@
 
 <?php
 
+
+// class object 
+
+
 class calculation{
 
 public $a, $b, $c;
@@ -63,7 +67,31 @@ public $a, $b, $c;
    echo "sum value is : ". $c1->sum()."<br>";
    echo "sum value is : ".$c2->sub()."<br>";
 
+//constractor 
 
+class person{
+   
+       public $name;
+       public $age;
+
+       function __construct($name,$age)
+       {
+        $this->name=$name;
+        $this->age=$age;
+       }
+
+       function show()
+       {
+        echo $this->name." - ".$this->age."<br>";
+       }
+}
+
+$p1=new person("Farhan",24);
+
+$p2=new person("sijan",20);
+
+$p1->show();
+$p2->show();
 
 
 ?>
