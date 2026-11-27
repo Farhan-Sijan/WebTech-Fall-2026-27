@@ -33,6 +33,44 @@
 <?php
 
 
+$number1=20;
+
+$number2=30;
+
+var_dump($number1);
+echo"<br>";
+var_dump($number2);
+
+
+
+echo"<br>";
+echo"<br>";
+
+
+// associative array 
+
+
+$name=array("Name"=>"Farhan","CGPA"=>3.77,"id"=>"24-56435-1");
+
+var_dump($name);
+
+
+echo"<br>";
+echo"<br>";
+
+
+
+//practice for each loop
+
+foreach($name as $x=>$y)
+    {
+        echo "$x = $y <br>";
+    }
+
+
+echo"<br>";
+
+
 // class object 
 
 
