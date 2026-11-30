@@ -27,7 +27,7 @@ include "../../Controller/fromController.php";
         <?php echo $EmailError; ?> </span>
 
         <label for="phone">phone</label>
-        <input type="tel" id="Phone" name="Phone" value="<? php echo htmlspecialchars("$Phone"); ?>">
+        <input type="tel" id="Phone" name="Phone" value="<?php echo htmlspecialchars("$Phone"); ?>">
         <span class="error">
             <?php echo $PhoneError; ?> </span>
 
@@ -44,7 +44,7 @@ include "../../Controller/fromController.php";
 
 
    <label for="UserName">UserName</label>
-   <input text="text" id="UserName" name="UserName" value="<? php echo htmlspecialchars("$UserName"); ?>">
+   <input type="text" id="UserName" name="UserName" value="<?php echo htmlspecialchars("$UserName"); ?>">
 
            <span class="error">
                 <?php echo $UserNameError; ?>

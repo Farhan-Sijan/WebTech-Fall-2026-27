@@ -1,16 +1,48 @@
 body {
-    background-color: rgb(125, 172, 226);
+    background-color: #0d71ce;
     color: black;
-    margin: 20px;
+    margin: 25px;
 }
 
 form {
-    background-color: rgb(143, 216, 228);
+    background-color: #a0dce4;
+    max-width: 400px;
     padding: 20px;
 }
 
-input {
+form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"] {
+    background-color: white;
+    color: black;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid gray;
+    box-sizing: border-box;
+}
+
+input[type="radio"] + label {
+    display: inline;
+    margin-right: 12px;
+}
+
+.error {
+    display: block;
+    color: darkred;
+}
+
+#submit {
+    display: block;
     background-color: navy;
     color: white;
     padding: 8px 16px;
+    margin-top: 15px;
+    border: none;
 }
