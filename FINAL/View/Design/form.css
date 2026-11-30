@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(125, 172, 226);
+    color: black;
+    margin: 20px;
+}
+
+form {
+    background-color: rgb(143, 216, 228);
+    padding: 20px;
+}
+
+input {
+    background-color: navy;
+    color: white;
+    padding: 8px 16px;
+}
