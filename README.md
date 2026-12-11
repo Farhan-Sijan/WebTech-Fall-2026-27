@@ -4,7 +4,7 @@ Welcome to my Web Technologies course repository!
 
 This repository contains my practical work based on the topics taught by my course instructor throughout the Fall 2026–27 semester.
 
-Whenever a new topic is covered in class, I practice it by writing code and upload my work to this repository. It helps me improve my web development skills and keep track of what I have learned in class.
+Whenever a new topic is covered in class, I practice it by writing code and upload my work to this repository. This repository helps me keep my course practice work organized and track what I have learned.
 
 ## 📂 Repository Structure
 
@@ -12,8 +12,13 @@ Whenever a new topic is covered in class, I practice it by writing code and uplo
 WebTech-Fall-2026-27/
 │
 ├── MID/
+│   ├── HTML
+│   ├── CSS
+│   └── JavaScript
 │
 ├── FINAL/
+│   ├── PHP
+│   └── Database
 │
 ├── Courier-Management-System/
 │   └── rider/
@@ -21,22 +26,27 @@ WebTech-Fall-2026-27/
 └── README.md
 ```
 
-## 📁 Folder Details
+## 📚 Topics Covered
 
-- **MID:** Practice work related to topics covered before the midterm.
-- **FINAL:** Practice work related to topics covered after the midterm.
-- **Courier-Management-System:** Project work, including the rider module.
+### Midterm
+- HTML
+- CSS
+- JavaScript
 
-## 🎯 Purpose
+### Final
+- PHP
+- Database Concepts and Practice
+
+## 🎯 Repository Purpose
 
 - Practice the topics taught in class.
-- Improve practical coding skills.
-- Understand web technologies through hands-on experience.
-- Keep all course-related practice work organized in one place.
+- Improve practical web development skills.
+- Apply theoretical knowledge through coding.
+- Keep all class-related exercises and project work organized in one place.
 
 ## 🛠️ Technologies
 
-This section will include the technologies I practice during the course.
+HTML | CSS | JavaScript | PHP | Database
 
 ---
 
